@@ -2,6 +2,26 @@
 
 All notable changes to this project will be documented in this file.
 
+## [1.2.1] - 2026-12-03
+
+### Bug Fixes
+
+- **deps:** Update symfony/filesystem for CVE-2026-135803 (#17)
+
+### Build
+
+- **deps-dev:** Bump laravel/pint from 1.32.1 to 1.32.2
+- **deps-dev:** Bump laravel/pint from 1.32.2 to 1.32.3
+- **deps-dev:** Bump phpstan/phpstan from 2.3.5 to 2.3.6
+- **deps-dev:** Bump phpstan/phpstan from 2.3.6 to 2.3.7
+- **deps-dev:** Bump predis/predis from 3.7.1 to 3.8.0
+
+### CI/CD
+
+- Auto-merge dependabot github-actions minor/patch (#9)
+- Pass release version input through env (#11)
+- Sync dependabot-auto-merge with the approved template (#14)
+
 ## [1.2.0] - 2026-11-13
 
 ### Bug Fixes
